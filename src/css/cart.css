@@ -1,0 +1,7 @@
+.container-cart {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 70%; /* Since left + right margins are 15%, width = 70% */
+    margin: 5% 20% 10%  auto; /* top: 15%, left/right: auto to center horizontally */
+  }

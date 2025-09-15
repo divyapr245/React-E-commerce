@@ -1,0 +1,13 @@
+.p-carousel-item {
+    flex: 0 0 calc(100% / 4); /* Ensures 4 images are shown */
+  }
+  
+  .p-carousel-content {
+    justify-content: center;
+  }
+  
+  
+  .card {
+    width: 100%;
+    margin-top: 5%;
+  }

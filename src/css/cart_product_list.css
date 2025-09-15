@@ -1,0 +1,11 @@
+.cart-product-list-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 2rem auto;
+    gap: 10%;
+  }
+  
+  .cart-product-list-items {
+    flex: 2;
+  }

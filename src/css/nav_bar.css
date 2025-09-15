@@ -1,0 +1,81 @@
+.navbar {
+ 
+  padding: 25px 20px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+  height: 10vh;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-left: auto;
+  margin-right: 39vw;
+}
+
+.navbar-left{
+  display: flex;
+  align-items: center;
+}
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: calc(100% - 100px);
+  margin-left: calc(100% - 90px);
+}
+
+/* Ensure h2 links don't break layout */
+.navbar-left h2,
+.navbar-right h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+.navbar-link {
+  text-decoration: none;  
+  color: #333;          
+}
+
+.cart-icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cart-count {
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+.cart-icon {
+  font-size: 20px;
+  color: #333;
+  cursor: pointer;
+}
+
+.top-bar {
+  background-color: #000;            /* Solid black background */                      /* Bright white text */
+  padding: 8px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;                  /* Medium weight for better visibility */
+  text-shadow: 0 0 1px rgba(255, 255, 255, 0.4); /* Optional subtle glow */
+}
+.top-bar p {
+  color: #fff;                       /* Bright white text */
+}
+.left-top-bar{
+  width: 30%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+

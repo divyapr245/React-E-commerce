@@ -1,0 +1,46 @@
+.reviews-container {
+    padding: 1rem;
+    max-width: 600px;
+    margin-left: 15%;
+    font-family: Arial, sans-serif; 
+  }
+  
+  
+  .user-info {
+    display: flex;
+    align-items: flex-start;
+  }
+  
+  .user-icon {
+    background-color: #4a90e2;
+    border-radius: 50%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1rem;
+  }
+  
+  .user-details {
+    flex: 1;
+  }
+  
+  .user-email {
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+    color: #333;
+  }
+  
+  .review-message {
+    font-size: 1.0rem;
+  }
+  .review-date {
+    color: #555;
+    font-size: 0.95rem;
+  }
+
+  .reviews-heading {
+    font-weight: 600;     
+    font-size: 1.5rem;   
+    margin-bottom: 40px;  
+  }
